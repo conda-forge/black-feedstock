@@ -1,5 +1,5 @@
 context:
-  version: "26.10.1"
+  version: "26.12.0"
 
 recipe:
   name: black-recipe
@@ -7,7 +7,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/b/black/black-${{ version }}.tar.gz
-  sha256: 5f9f83beae62437e060dafd53d7f1fc327e3d3494f74d72ee5c2b73eb90fc4e7
+  sha256: 2b60cd9e63f3d3e792766392fcefc6319a5d061d087a923e4d794df908c53824
 
 build:
   number: 0
